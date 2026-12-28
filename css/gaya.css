@@ -17,7 +17,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:2px;box-shadow:0 0 0 
 #menu{display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:18px 16px 18px;pointer-events:none}
 #menu>*{pointer-events:auto;width:100%;max-width:430px}
 .sign{display:flex;align-items:center;gap:14px;background:var(--blue);color:#fff;border:4px solid #fff;border-radius:16px;padding:14px 18px 10px;box-shadow:0 6px 0 rgba(10,47,107,.28)}
-.sign svg{flex:none}.sign p{font-size:16px;font-weight:700;margin-top:4px}
+.sign svg{flex:none}.sign h1{font-size:clamp(23px,7.1vw,34px);white-space:nowrap}.sign p{font-size:16px;font-weight:700;margin-top:4px}
 .foot{display:grid;gap:10px}.foot .go{font-size:23px;min-height:62px}.foot .w{font-size:15px;min-height:48px;padding-inline:3px}.foot .row{gap:7px}.sheet .line{font-size:16px;padding-inline:4px}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .pick button{background:#fff;border:4px solid #fff;border-radius:14px;padding:9px 6px 5px;text-align:center}
@@ -73,7 +73,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:2px;box-shadow:0 0 0 
 #tU{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:center;background:#ffe9ae;border-radius:14px;padding:8px 14px 7px;font-size:15px;line-height:1.3}#tU:empty{display:none}#tU .ar{font-size:25px;line-height:1.9}#tU b{font-weight:900}
 @keyframes up{from{transform:translateY(100%)}}@keyframes pop{40%{transform:scale(1.35)}}
 @media (min-width:900px),(min-aspect-ratio:5/4){#menu{padding:min(28px,3vh) max(16px,3vw);align-items:flex-start}#menu>*{max-width:min(430px,46vw)}#tamat{align-items:center;justify-content:flex-end;padding-right:5vw}.sheet{border-radius:26px;max-height:92%}@keyframes up{from{transform:translateY(40px);opacity:0}}}
-@media (max-height:640px){#tanya .ar{font-size:30px;line-height:2}#menu h1{font-size:28px}.foot .go{min-height:50px}.pick span{display:none}}
+@media (max-height:640px){#tanya .ar{font-size:30px;line-height:2}#menu h1{font-size:clamp(23px,7.1vw,28px)}.foot .go{min-height:50px}.pick span{display:none}}
 @media (min-aspect-ratio:5/4){.top{position:absolute;left:14px;top:12px;width:312px!important}#hint{max-width:90vw!important}}
 @media (min-aspect-ratio:5/4) and (max-width:1090px){#hud{align-items:flex-end}#hud>*{max-width:min(440px,calc(100vw - 350px))}#hint{left:50%;transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.sheet,#mult.pop,#tBin svg,#hint .pn,.kini em{animation:none!important}#speed{display:none}}

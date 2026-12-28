@@ -1,4 +1,4 @@
-# Lari Federal
+# Santai Al-Fatihah
 
 Game larian 3D tiga lorong di Lebuhraya Persekutuan Shah Alam, sambil belajar tajwid dan Surah Al-Fatihah. Dibina dengan [three.js](https://threejs.org).
 

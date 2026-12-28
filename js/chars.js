@@ -97,6 +97,7 @@ export class Watak {
     else if (pose === 'hit') Object.assign(T, { hl: -.9, hr: -.55, kl: .5, kr: .9, al: -2.2, ar: -2.6, el: -.4, er: -.4, zl: 1, zr: -1, tx: -.25, hx: .3 });
     else if (pose === 'win') { const j = Math.abs(S(p * 2.2)); Object.assign(T, { al: -2.75, ar: -2.75, el: -.35 - j * .3, er: -.35 - j * .3, zl: .45, zr: -.45, kl: (1 - j) * .5, kr: (1 - j) * .5, hl: -(1 - j) * .3, hr: -(1 - j) * .3, y: j * .24 - .03, hx: -.12 }); }
     else { const w = pose === 'wave'; Object.assign(T, { tx: S(p) * .015, y: S(p) * .008, al: S(p) * .05, ar: w ? -2.7 : -S(p) * .05, er: w ? -.5 + S(p * 4.5) * .35 : -.25, zr: w ? -.35 + S(p * 4.5) * .22 : -.12, hy: S(p * .37) * .28, hz: S(p * .6) * .05, tz: S(p * .5) * .02 }); }
+    if (this.kind === 'hawa' && pose === 'run') { T.kl *= .42; T.kr *= .42; T.hl *= .82; T.hr *= .82; } // langkah lebih kemas supaya kaki tidak menembusi kain
     if (o.umb) { T.al = T.al * .3; T.ar = -2.05; T.er = -.7; T.zr = -.05; }
     for (const k in T) r[k] = this.w[k] = lerp(this.w[k] ?? T[k], T[k], pose === 'run' ? Math.min(1, a * 1.6) : a);
     const [l, q] = this.legs, [m, n] = this.arms; l.h.rotation.x = r.hl; q.h.rotation.x = r.hr; l.k.rotation.x = r.kl; q.k.rotation.x = r.kr; m.a.rotation.set(r.al, 0, -r.zl); n.a.rotation.set(r.ar, 0, -r.zr); m.e.rotation.x = r.el; n.e.rotation.x = r.er;
